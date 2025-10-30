@@ -1,0 +1,151 @@
+@import url('https://fonts.googleapis.com/css2?family=Mouse+Memoirs&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+   background-color: #f4f0ea;
+   color: rgb(52, 33, 7);
+   font-family: "Mouse Memoirs", sans-serif;
+}
+
+header {
+    padding: 2rem;
+    background-color: yellowgreen;
+    text-align: center;
+}
+
+main {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+section{
+    display: flex;
+    flex-direction: column;
+    gap: 1;
+}
+
+h2{
+    color: rgb(33, 26, 2);
+    font-size: 1.2rem;
+}
+
+input[type="radio"], input[type="checkbox"] {
+    accent-color: #687511;
+}
+
+input[type="text"], input[type="password"], input[type="date"], input[type="email"] {
+    width: 100%;
+    padding: 0.6rem;
+    border: 2px solid #687511;
+    outline: none;
+    border-radius: 5px;
+    background-color: transparent;
+}
+
+input::placeholder {
+    color: rgb(16, 16, 4);
+}
+
+select {
+    cursor: pointer;
+    background-color: #a3ab6b;
+    color: black;
+    border-radius: 5px;
+    border: none;
+    outline: none;
+}
+
+img {
+    width: 15rem;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background-color: #a3ab6b;
+    color: black;
+    padding: 1rem;
+}
+
+td {
+    color: black;
+    padding: 1rem;
+    text-align: center;
+}
+
+tfoot td {
+    background-color: #a3ab6b;
+    color: black;
+}
+
+details {
+    background-color: #a3ab6b;
+    border-radius: 5px;
+    padding: 1rem;
+}
+
+summary {
+    color: black;
+    margin: 0.5rem;
+    cursor: pointer;
+}
+
+ol {
+    margin-left: 1.5rem;
+}
+
+ol li {
+padding: 0.2rem;
+}
+
+fieldset {
+border: 2px solida #a3ab6b;
+border-radius: 5px;
+padding: 1rem;
+}
+
+legend {
+    color: black;
+    padding: 0 0.5rem;
+}
+
+textarea {
+    outline: none;
+    border-radius: 5px;
+    border: 2px solid #a3ab6b;
+    background-color: transparent;   
+}
+
+button {
+    background-color: #a3ab6b;
+    border: none;
+    padding: 0.5rem;
+    color: #ffffff;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+footer {
+    background-color: #687511;
+    padding: 2rem;
+    text-align: center;
+}
+.paragrafo-footer {
+    color: rgb(237, 214, 1);
+}
+
+footer a {
+    text-decoration: none;
+    color: rgb(255, 123, 0);
+}

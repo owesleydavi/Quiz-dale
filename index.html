@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+
+<html></html>
+    <head>
+        <title>Quiz para ex alunos do Dale Coutinho</title>
+        <meta name="description" content="Um quiz interativo para testar sua memoria.">
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body></body>
+    <header>
+        <h1>Quiz interativo para ex alunos do Dale</h1>
+        <p>Teste sua memoria!</p>
+    </header>
+    <main>
+        <!--Introducao-->
+        <section>
+            <h2>Sobre esse quiz</h2>
+            <p>Este quiz foi desenvolvido para testar sua memoria em tempos de dale</p>
+            <p>Voce encontrara diferentes tipos de perguntas sobre o Dale Coutinho. Desafie-se com este quiz!</p>
+        </section>
+        <!--Pergunta 1:-->
+        <section>
+            <h2>Pergunta 1: Qual foi o nome da nossa primeira professora de ingles?</h2>
+            <form>
+                <input type="radio" value="Carina" id="p1a" name="pergunta1">
+                <label for="p1a">Carina</label><br>
+                <input type="radio" value="Priscila" id="p1b" name="pergunta1">
+                <label for="p1b">Priscila</label><br>
+                <input type="radio" value="Madalena" id="p1c" name="pergunta1">
+                <label for="p1c">Madalena</label><br>
+                <input type="radio" value="Cinthia" id="p1d" name="pergunta1">
+                <label for="p1d">Cinthia</label><br>
+            </form>
+        </section>
+        <!--Pergunta 2: texto-->
+        <section>
+            <h2>Pergunta 2: Na primeira série o nosso primeiro passeio foi para o _____</h2>
+            <form>
+            <input type="text" id="p2" name="Pergunta2" placeholder="Digite aqui sua resposta...">
+            </form>
+        </section>
+        <!--Pergunta 3: senha-->
+        <section>
+            <h2>Pergunta 3:Escreva o nome de um professor ou aluno que voce mais detestava</h2>
+            <form>
+                <input type="password" id="p3" name="pergunta3" placeholder="Digite aqui sua resposta...">
+            </form>
+        </section>
+        <!--Pergunta 4: data-->
+        <section>
+            <h2>Pergunta 4: Em que ano a nossa sala passou a ter rodízio de professores, um para cada matéria?</h2>
+            <form>
+                <input type="date" id="p4" name="pergunta4">
+            </form>
+        </section>
+        <!--Pergunta 5: seleção múltipla-->
+        <section>
+            <h2>Pergunta 5: Quais desses esportes o Dale nunca pegou pódio nos campeonatos escolares?</h2>
+            <form>
+                <input type="checkbox" id="p5a" name="pergunta5" value="Voleibol masculino">
+                <label for="p5a">Voleibol masculino</label>
+                <input type="checkbox" id="p5b" name="pergunta5" value="Voleibol feminino">
+                <label for="p5b">Voleibol feminino</label>
+                <input type="checkbox" id="p5c" name="pergunta5" value="Handebol feminino">
+                <label for="p5c">Handebol feminino</label>
+                <input type="checkbox" id="p5d" name="pergunta5" value="Futsal masculino">
+                <label for="p5d">Futsal masculino</label>
+                <input type="checkbox" id="p5e" name="pergunta5" value="Xadrez masculino">
+                <label for="p5e">Xadrez masculino</label>
+                
+            </form>
+        </section>
+        <!--Pergunta 6: Upload de arquivo-->
+        <section>
+            <h2> Pergunta 6: Faça o upload de uma foto sua da época do Dale</h2>
+            <form>
+                <input type="file" id="p6" name="pergunta6">
+            </form>
+        </section>
+        <!--Pergunta 7: Menu suspenso-->
+        <section>
+            <h2>Pergunta 7: Selecione o nome do seu professor preferido da época</h2>
+            <form>
+                <select name="pergunta7" id="p7">
+                    <option value="Luciane">Luciane</option>
+                    <option value="Angela">Angela</option>
+                    <option value="Emilia">Emilia</option>
+                    <option value="Alex">Alex</option>
+                    <option value="Vanusa">Vanusa</option>
+                    <option value="Rafael">Rafael</option>
+                </select>
+            </form>
+        </section>
+        <!--Pergunta 8: Imagem-->
+        <section>
+            <h2>Pergunta 8: Quem foram os responsaveis pela criação do perfil abaixo?</h2>
+            <img src="Perfil.jfif" alt=" perfil fake de um professor criado na época"><br>
+            <input type="text" id="p8" name="pergunta8" placeholder="Digite os nomes aqui...">
+        </section>
+        <!--Tabela de Pontuação-->
+        <section>
+            <h2>Tabela de Pontuação</h2>
+            <table border="1">
+                <thead>
+                    <tr>
+                        <th>Pontuação</th>
+                        <th>Avaliação</th>
+                    </tr>
+                </thead>
+                <tbody>
+                <tr>
+                    <td>0-2</td>
+                    <td>Não desista! Forçe um pouco mais a memória que voce consegue!</td>
+                </tr>
+                <tr>
+                    <td>3-4</td>
+                    <td>Nada mal, mas dá para lembrar de mais coisas, hein?</td>
+                </tr>
+                <tr>
+                    <td>5-7</td>
+                    <td>E não é que voçe lembra de algumas coisas?</td>
+                </tr>
+                <tr>
+                    <td>8</td>
+                    <td>Perfeito, voce realmente lembra de tudo, hein?</td>
+                </tr>
+                </tbody>
+                <tfoot>
+                    <tr>
+                        <td colspan="2">Boa sorte na próxima! Trabalhe mais a memoria.</td>
+                    </tr>
+                </tfoot>
+            </table>
+        </section>
+        <!--Lista de respostas-->
+        <section>
+            <h2>Verifique suas respostas</h2>
+            <details>
+                <summary>Clique aqui para ver as respostas do quiz</summary>
+            <ul>
+                <li>Madalena</li>
+                <li>Zoologico</li>
+                <li>Resposta pessoal</li>
+                <li>2015</li>
+                <li>Voleibol feminino, Futsal masculino</li>
+                <li>Resposta pessoal</li>
+                <li>Resposta pessoal</li>
+                <li>Bianca e Leticia</li>
+            </ul>
+            </details>
+        </section>
+        <!--Formulario de Feedback-->
+        <section>
+            <h2>Nos de o seu feedback</h2>
+            <form>
+                <fieldset>
+                    <legend>Informações de contato</legend>
+                <label for="nome">Nome:</label>
+                <input type="text" id="nome" name="nome"><br>
+                <label for="email">Email:</label>
+                <input type="text" id="email" name="email"><br>
+                <br>
+                <label for="Comentários">Comentários</label><br>
+                <textarea name="comentários" id="comentários" cols="50" placeholder="Digite aqui seus comentários"></textarea><br>
+                <button onclick="alert('FEEDBACK ENVIADO')">Envie o feedback</button>
+                </fieldset>
+            </form>
+        </section>
+    </main>
+    <footer>
+        <p class="paragrafo-footer">&copy Quiz interativo para ex alunos do dale. Todos os direitos reservados.</p>
+        <p class="paragrafo-footer">Siga o Dale no instagram <a href="https://www.instagram.com/dalecoutinho.ofc/" target="_blank">clique aqui</a></p>
+    </footer>
+    <body>
+<html>
